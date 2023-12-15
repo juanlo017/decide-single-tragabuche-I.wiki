@@ -254,3 +254,8 @@ Ejemplo de gestión de issue: [#44](https://github.com/juanlo017/decide-single-t
 Conclusiones y trabajo futuro
 =====================================
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+
+
+
+
