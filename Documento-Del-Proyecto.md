@@ -98,15 +98,17 @@ Ejercicio de propuesta de cambio
 =====================================
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
 
-- Análisis de posibles cambios.
-- Elección de la funcionalidad.
-- Crear issue con la plantilla correspondiente, eligiendo responsables, fecha de reporte, fecha estimada finalización, descripción de la    funcionalidad.
-- Crear la rama correspondiente a la funcionalidad.
+- Análisis y elección de posibles cambios: Primero se analizan los posibles cambios que hacer en el proyecto de decide, mirando las propuestas de cambio de la wiki de la asignatura y eligiendo aquella que sea oportuna implementar.
+- Crear issue: Utilizando la plantilla descrita en el documento de gestión de issues del grupo de trabajo creamos la issue correspondiente a la funcionalidad. Esta debe incluir una descripción, persona responsable del cambio y responsable de revisión del cambio, fecha de reporte y fecha estimada finalización. Hay que incluir también las tags correspondientes de prioridad y la tag de feature de la issue.
+- Crear la rama correspondiente a la funcionalidad: Se creará la rama para dicha funcionalidad, siguiendo la gestión de ramas descrita en la metodología de ramas gitflow. Esto se puede hacer desde el propio github o de manera local con los comandos: `git branch <nombre>` (crea la rama), y posteriormente ejecutar el comando: `git push -u origin <nombre-rama>` (añade la rama al repositorio remoto).
 - Hacer los cambios correspondientes para la funcionalidad.
 - Hacer testing de las ramas.
-- Committear cambios, pushear cambios a la rama.
-- Cuando estén los cambios en la rama crear una pull request a develop donde se runeará el workflow para cmprobar que los testing funcionan.
-- El revisor de la issue debe revisar que está bien implementado y debe aprobar la pull request para poder hacer merge de los cambios, si no está bien la funcionalidad o falta algo se rechazará la pull request.
+- Probar que los tests corren tras efectuar los cambios con el comando: `./manage.py test`
+- Committear cambios: Se efectuan los commits (idealmente deben ser commits atómicos), comando: `git commit -a` o `git add <archivos a añadir>` seguido de `git commit`.  A continuación se abrirá en la consola un fichero para el mensaje de commit que se deberá hacer comforme a lo descrito respecto a mensajes de commit en el documentos de constitución del proyecto.
+- Pushear cambios a la rama remota con el comando: `git push`
+- Cuando estén los cambios en la rama, se debe crear una pull request hacia develop donde se ejecutará el workflow 'django.yml' para comprobar que el build de la aplicación funciona.
+- A continuación, el revisor asignado a la issue debe revisar que está bien implementado y debe aprobar la pull request para poder hacer merge de los cambios, si no está bien la funcionalidad o falta algo se rechazará la pull request.
+- Cuando estos 2 checks se han superado, se podrá hacer el merge de las funcionalidades a develop y posteriormente a master.
 - Se cierra la issue.
 - Si procede se creará y pusheará una tag al repo y el workflow de releases se encargará a hacer la release de la tag asociada.
 
