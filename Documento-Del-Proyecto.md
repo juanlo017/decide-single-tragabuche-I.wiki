@@ -31,7 +31,7 @@ Indicadores del proyecto
 
 | Miembro del equipo | 	Horas | 	Commits | 	LoC | 	Test | 	Issues | 	Incremento | 
 | ------------------------------ | -----| ---- | ----- | ----- | ----- | -------------------- |
-| Grosso Gómez de Terreros, Javier |	HH 	| XX | YY | ZZ | II | Descripción breve |
+| Grosso Gómez de Terreros, Javier |	HH 	| 7 | 579 | 7 | 4 | Traducciones al español y multiples idiomas |
 | Castro Vázquez, Jose  |	HH 	| XX | YY | ZZ | II | Descripción breve |
 | Sánchez Hossford, Alexander Alicia  |	HH 	| XX | YY | ZZ | II | Descripción breve |
 | López  Quiros, Juan |	HH 	| XX | YY | ZZ | II | Descripción breve |
