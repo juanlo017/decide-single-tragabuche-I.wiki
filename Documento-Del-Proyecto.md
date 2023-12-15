@@ -31,22 +31,12 @@ Indicadores del proyecto
 
 | Miembro del equipo | 	Horas | 	Commits | 	LoC | 	Test | 	Issues | 	Incremento | 
 | ------------------------------ | -----| ---- | ----- | ----- | ----- | -------------------- |
-| Grosso Gómez de Terreros, Javier |	HH 	| 7 | 579 | 7 | 4 | Traducciones al español y multiples idiomas |
-| Castro Vázquez, Jose  |	HH 	| XX | YY | ZZ | II | Descripción breve |
-| Sánchez Hossford, Alexander Alicia  |	HH 	| XX | YY | ZZ | II | Descripción breve |
-| López  Quiros, Juan |	HH 	| XX | YY | ZZ | II | Descripción breve |
-| Albalat Ortiz, Samuel |	HH 	| XX | YY | ZZ | II | Descripción breve |
-| Cuenca Pérez, Pablo |	HH 	| XX | YY | ZZ | II | Descripción breve |
-|TOTAL 	| HH | tXX | tYY | ZZ | II | Descripción breve |
-
-Siendo cada atributo de la tabla respecto a cada miembro del proyecto y el total de la siguiente forma:
-
-    Horas: número de horas empleadas en el proyecto
-    Commits: commits realizados
-    LoC: lineas de codigo generadas
-    Test: tests realizados
-    Issues: issues del proyecto generadas por el equipo
-    Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+| Grosso Gómez de Terreros, Javier | HH | 07 | 1828 | 07 | 08 | Implementación de la traducción a diferentes idiomas |
+| Sánchez Hossford, Alexander Alicia  |	HH | 09 | 468 | 09 | 08 | Funcionalidad para las votaciones de tipo Sí/No |
+| López  Quirós, Juan |	HH | 21 | 306 | 09 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (borda) |
+| Cuenca Pérez, Pablo |	HH | 11 | 413 | 06 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (parity) |
+| Castro Vázquez, Jose  | HH | XX | YY | ZZ | II | Descripción breve |
+|TOTAL 	| HH | 48 | 3.015 | 32 | 20 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
 
 
 Integración con otros equipos
