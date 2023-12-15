@@ -87,7 +87,7 @@ Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 =====================================
 
 
-Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-2, se realizo una repartición de las tareas sugeridas en la wiki, que son las tareas que están asignadas en el tablero del equipo.
+Para desarrollar el proyecto, a nivel interno del subequipo de decide-single-tragabuche-I, elegimos algunas de las tareas sugeridas en la wiki y las asignamos a cada miembro del equipo en el tablero de GitHub Projects.
 
 Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
 
