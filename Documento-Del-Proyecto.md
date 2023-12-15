@@ -76,7 +76,38 @@ En cada uno de estos incrementos están asumidos los añadidos de tests. Además
 Descripción del sistema (1.500 palabras aproximadamente)
 =====================================
 
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto.
+Decide es un sistema de voto electrónico educativo seguro, que da una solución al proceso de votación. Es sencillo y garantiza seguridad al estar encriptado de punto a punto. Tambien da anonimato gracias al uso de votación secreta.
+Este sistema software es libre y público, con el codigo en GitHub (https://github.com/juanlo017/decide-single-tragabuche-I). Se destaca por su arquitectura modular o subsistemas independientes conectados mediante API y tiene capacidad para abordar el problema de la votación de manera efectiva, aunque no necesariamente para su implementación en entornos de uso real.
+
+Cada modulo se encarga de una tarea especifica en la aplicación, coordinándose entre dos o mas subsistemas cuando es necesario. Estos Módulos son:
+ 
+- **Base**: tiene un funcionamiento similar a las librerías. Se encarga de las funcionalidades comunes del sistema. 
+- Autenticación: se encarga de la autenticación de los votantes al acceder a la pagina de votación, sirviendo posteriormente para comprobar si puedes votar en la votación al a que se ha accedido. Ahora funciona accediendo con un usuario y contraseña. 
+- **Censo**:  esta fuertemente relacionado con el módulo de autenticación explicado anteriormente. Se encarga de controlar y autorizar quien puede votar en que votación. Funciona asociando un usuario a la votación, y quien no tenga esa relación, no podrá votar. 
+- **Votación**: define las votaciones y dentro tiene varias clases con su atributos. Las dos clases principales son las preguntas, las opciones y el voto en sí. 
+- **Cabina de votación**: conocida como booth desde el punto del sistema. Es la encargada de a interfaz a la que accede el usuario para realizar la votación de forma sencilla. 
+- **Mixnet**: se encarga de la parte criptográfica a la hora de almacenar los votos en la base de datos. Es como una red de computadoras que trabajan juntas (de 1 a n), genera una clave compartida para cifrar los votos y solo se descifra cuando estén todas de acuerdo. 
+Para desvincular al voto del votante, cada computadora mezcla los votos que recibe y luego los pasa a la siguiente. Cuando termina, se verifica que ninguna de las computadoras haya alterado los votos y mediante pruebas matemáticas se aseguran de que el orden de las operaciones no afecte los resultados
+
+![imagen](https://github.com/juanlo017/decide-single-tragabuche-I/assets/59439742/5e25adbb-8b11-4abc-afea-50b3c95793f9)
+
+- **Post Procesado**: tras obtener los votos despues del recuento, se genera el resultado según el tipo de votación que se ha realizado. Se aplica las reglas como según si la votación es simple, de paridad, etc. 
+- **Visualizar**: Simplemente se encarga de la interfaz para mostrar los resultados obtenidos en el post procesado de una forma que sea facil de entender mediante tablas. 
+
+El esquema siguiente muestra la relación simplificada de cada subsistema: 
+
+![imagen](https://github.com/juanlo017/decide-single-tragabuche-I/assets/59439742/d6e4ded2-4ee5-4aa1-aa36-992e313cae2f)
+
+
+### Cambios desarrollados en el proyecto:
+
+1. **Traducciones**: Para la implementación de traducciones se han realizado cambios tanto al backend como al frontend para añadir a la pantalla la posibilidad de que se puedan realizar cambios de idioma. Se han implementado una gran cantidad de los mismos, entre ellos encontramos algunos más interesantes como el esperanto o el turco.
+2. **Votación Si/No**: La votación si/no resulta bastante auto descriptiva en el título. Para la implementación de este tipo de votación se decidió añadir una posibilidad nueva en la lista de votaciones y la votación cuenta con la peculiaridad de que los campos de respuestas no pueden ser rellenados. Las posibilidades de respuesta se añaden automáticamente al seleccionar el tipo de pregunta que se está realizando. Contar con este tipo de votación resulta de gran ayuda para ciertas preguntas y ahorra tiempo en la realización de las mismas.
+3. **PostProcesado de paridad**: El PostProcesado de paridad se realizó en la parte de backend de la aplicación. Este sistema de PostProcesado busca igualar los votos tras los resultados de la votación. Este procesa busca reajustar los resultados de la votación con algún propósito. En algunas ocasiones puede ser con la intención de buscar algún tipo de cuota, pero principalmente se usa con la idea de igualar un resultado cuando la votación inicia de manera dispar. Es decir, cuando una votación ya cuenta con un número de votos antes de iniciarse.
+4. **Registro de nuevos usuarios**: El registro de nuevo usuarios se realizó con la intención de permitir a nuevos usuarios darse de alta en el sistema decide. Estos nuevos usuarios rellenarían un formulario con distintos campos para poder ser añadidos a la base de datos general. Donde un administrador los añadiría al censo de una votación para permitirles acceder a la misma. Un sistema para realizar login no requiere ser implementado ya que la pantalla en la que se realizan las votaciones dispone de un sistema de login.
+5. **PostProcesado de Borda**: El PostProcesado de borda es notablemente más complejo que el de paridad. No es comúnmente utilizado como PostProcesado ya que es un sistema de votación en sí mismo. El sistema de Borda inicia asignando una serie de puntos a cada opción y ordena las distintas opciones según esta serie de puntos que se les han asignado. Los puntos de cada opción se acumulan a lo largo de todas las votaciones realizadas y la opción ganadora resultará ser la que ha obtenido una mayor puntuación a lo largo del proceso.
+6. **Importación de Excel para el censo**: Esta implementación se llevará a cabo debido a lo tedioso que se puede volver el sistema de censo. Con este incremento se pretende facilitar el trabajo de los administradores permitiéndoles añadir directamente el censo de una votación a través de una importación de un archivo de Excel. En este Excel deberán estar añadidos todos los usuarios que vayan a ser añadidos a la votación, así como la propia votación en la que van a estar censados. Con este sistema todos los usuarios serán añadidos sin dificultades más allá de la de realizar el Excel.
+
 
 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 =====================================
