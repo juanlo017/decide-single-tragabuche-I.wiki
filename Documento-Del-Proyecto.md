@@ -180,25 +180,34 @@ Instrucciones para tener un entorno de desarrollo funcional:
 1. Instalar Ubuntu, ya sea en máquina virtual con VirtualBox o en una partición
 2. Instalar Python 3.10
 3. Crear y activar un entorno virtual
-Python3 -m venv egcenv (para crear el entorno virtual)
-Source egcenv/bin/actívate (para activar el entorno virtual)
+
+     Python3 -m venv egcenv (para crear el entorno virtual)
+     Source egcenv/bin/actívate (para activar el entorno virtual)
+
 4. Clonar o descargar el repositorio decide-single-tragabuche-I
 5. Instalar las dependencias
 Accedemos a la carpeta que contiene el fichero requirements.txt y ejecutamos
-Pip install -r requirements.txt
+
+     Pip install -r requirements.txt
+
 6. Creamos la base de datos con postgres, creamos un usuario de postgres y una base de datos. A continuación un ejemplo, pero podemos usar el usuario, contraseña y nombre de base de datos que queramos
-sudo su – postgres
-psql -c “create user decideuser with password decidepass123”
-psql -c “create database decidedb owner decideuser”
+
+     sudo su – postgres
+     psql -c “create user decideuser with password decidepass123”
+     psql -c “create database decidedb owner decideuser”
+
 7. Modificamos el archive local_settings.py para añadir el usuario y la base de datos recién creada. También configurar los puertos y url de ejecución si es necesario.
 8. Instalar visual studio para trabajar con el código.
 9. Ejecutar la aplicación
 Realizamos las migraciones dentro de la carpeta del proyecto
-Python3 manage.py makemigrations
-Python3 manage.py migrate
-Python3 manage.py createsuperuser (para la creación de un superusuario o usuario administrador)
+
+     Python3 manage.py makemigrations
+     Python3 manage.py migrate
+     Python3 manage.py createsuperuser (para la creación de un superusuario o usuario administrador)
+
 Y ejecutamos la aplicación
-Python3 manage.py runserver
+
+     Python3 manage.py runserver
 
 
 Ejercicio de propuesta de cambio 
