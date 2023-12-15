@@ -102,7 +102,7 @@ Se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 - Crear issue: Utilizando la plantilla descrita en el documento de gestión de issues del grupo de trabajo creamos la issue correspondiente a la funcionalidad. Esta debe incluir una descripción, persona responsable del cambio y responsable de revisión del cambio, fecha de reporte y fecha estimada finalización. Hay que incluir también las tags correspondientes de prioridad y la tag de feature de la issue.
 - Crear la rama correspondiente a la funcionalidad: Se creará la rama para dicha funcionalidad, siguiendo la gestión de ramas descrita en la metodología de ramas gitflow. Esto se puede hacer desde el propio github o de manera local con los comandos: `git branch <nombre>` (crea la rama), y posteriormente ejecutar el comando: `git push -u origin <nombre-rama>` (añade la rama al repositorio remoto).
 - Hacer los cambios correspondientes para la funcionalidad.
-- Hacer testing de las ramas.
+- Hacer testing de la funcionalidad.
 - Probar que los tests corren tras efectuar los cambios con el comando: `./manage.py test`
 - Committear cambios: Se efectuan los commits (idealmente deben ser commits atómicos), comando: `git commit -a` o `git add <archivos a añadir>` seguido de `git commit`.  A continuación se abrirá en la consola un fichero para el mensaje de commit que se deberá hacer comforme a lo descrito respecto a mensajes de commit en el documentos de constitución del proyecto.
 - Pushear cambios a la rama remota con el comando: `git push`
