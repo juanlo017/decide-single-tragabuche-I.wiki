@@ -254,15 +254,17 @@ Ejemplo de gestión de issue: [#44](https://github.com/juanlo017/decide-single-t
 Conclusiones y trabajo futuro
 =====================================
 
-Una conclusión de trabajo implica hablar los problemas que hemos tenido a lo largo del proyecto, pero también hablar de los aspectos positivos. 
+Realizar una conclusión de trabajo implica hablar sobre los problemas que hemos tenido a lo largo del proyecto, pero también hablar de los aspectos positivos. 
 
-Gracias a este proyecto hemos aprendido a poder mejorar y realizar cambios en un código heredado, con la dificultad del uso de un lenguaje de programación que ninguno sabia. La falta de experiencia con Django y la necesidad de trabajar en un entorno virtual o en una partición de Ubuntu, eran aspectos que requerían tiempo y esfuerzo de aprendizaje. 
+Gracias a este proyecto hemos obtenido la capacidad de mejorar y realizar cambios en un código heredado, con la dificultad del uso de un lenguaje de programación que ninguno sabia. La falta de experiencia con Django y la necesidad de trabajar en un entorno virtual o partición de Ubuntu, eran aspectos que requerían tiempo y esfuerzo de aprendizaje. 
 
-A pesar de ser un grupo Single, no requiriendo coordinación con otros grupos, si era necesario entre nosotros, de ahí la importancia de la comunicación interna. La suerte de tener miembros implicados y comprometidos en el proyecto es un aspecto muy positivo para superar estas dificultades. Como se puede comprobar, hemos tenido cerca de 15 reuniones, tanto presenciales como virtuales. Ademas de realizar al principio una reunión informal lúdica para conocernos entre nosotros y tener un ambiente mas cómodo y de compañerismo. 
+A pesar de ser un grupo Single, no requiriendo coordinación con otros grupos, si era necesaria entre nosotros, de ahí la importancia de la comunicación interna. La suerte de tener miembros implicados y comprometidos en el proyecto es un aspecto muy positivo para superar estas dificultades. Como se puede comprobar, hemos tenido cerca de 15 reuniones, tanto presenciales como virtuales. Además de realizar al principio una reunión informal lúdica para conocernos entre nosotros y tener un ambiente mas cómodo y de compañerismo. 
 
 Las complicaciones que surgieron con el despliegue de Docker ofreció oportunidades para aprender y mejorar en ese área.
 
-En resumen, el proyecto nos hizo enfrentarnos a desafíos importantes, pero gracias al compañerismo entre los miembros de equipo pudimos acabar con el proyecto. Además de servir para el mundo laboral, ya que estos casos, pese a no ser 100% realista, por primera vez nos ha dado experiencias mas cercanas a la realidad laboral. 
+En resumen, el proyecto nos hizo enfrentarnos a desafíos importantes, pero gracias al compañerismo entre los miembros de equipo pudimos acabar con el proyecto. Además de servir como preparación para el mundo laboral, ya que estos casos, pese a no ser completamente realista, por primera vez nos ha dado experiencias mas cercanas a la realidad laboral. 
+
+Concluiremos el documento señalando nuestras propuestas para futuras mejoras. Proponemos la creación de una interfaz de usuario para que puedan observar en que votaciones están censados y cuales de estas votaciones se encuentran activas y proponemos también la adaptación del proyecto a una aplicación móvil.
 
 
 
