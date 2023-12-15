@@ -38,7 +38,7 @@ Indicadores del proyecto
 | López  Quiros, Juan |	HH 	| XX | YY | ZZ | II | Descripción breve |
 | Albalat Ortiz, Samuel |	HH 	| XX | YY | ZZ | II | Descripción breve |
 | Cuenca Pérez, Pablo |	HH 	| XX | YY | ZZ | II | Descripción breve |
-|TOTAL 	| tHH | tXX | tYY | tZZ | tII | Descripción breve |
+|TOTAL 	| HH | tXX | tYY | ZZ | II | Descripción breve |
 
 Siendo cada atributo de la tabla respecto a cada miembro del proyecto y el total de la siguiente forma:
 
@@ -94,12 +94,22 @@ Entorno de desarrollo (800 palabras aproximadamente)
 
 Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
 
-Ejercicio de propuesta de cambio
+Ejercicio de propuesta de cambio 
 =====================================
-
 Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+
+- Análisis de posibles cambios.
+- Elección de la funcionalidad.
+- Crear issue con la plantilla correspondiente, eligiendo responsables, fecha de reporte, fecha estimada finalización, descripción de la    funcionalidad.
+- Crear la rama correspondiente a la funcionalidad.
+- Hacer los cambios correspondientes para la funcionalidad.
+- Hacer testing de las ramas.
+- Committear cambios, pushear cambios a la rama.
+- Cuando estén los cambios en la rama crear una pull request a develop donde se runeará el workflow para cmprobar que los testing funcionan.
+- El revisor de la issue debe revisar que está bien implementado y debe aprobar la pull request para poder hacer merge de los cambios, si no está bien la funcionalidad o falta algo se rechazará la pull request.
+- Se cierra la issue.
+- Si procede se creará y pusheará una tag al repo y el workflow de releases se encargará a hacer la release de la tag asociada.
 
 Conclusiones y trabajo futuro
 =====================================
-
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
