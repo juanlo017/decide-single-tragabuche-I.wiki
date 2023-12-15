@@ -41,7 +41,7 @@ Actas de las reuniones en las que se tomaron decisiones importantes
 =====================================
 
 
-## ACTA 2023-1
+### ACTA 2023-1
 
 * Fecha:  21/09/2023
 
@@ -56,7 +56,7 @@ Actas de las reuniones en las que se tomaron decisiones importantes
   * Acuerdo 2023-01-03: Determinar la dificultad del proyecto. Se acabó eligiendo el tipo SINGLE por diferentes motivos, por los cuales todos estábamos de acuerdo. 
  
 
-## ACTA 2023-2
+### ACTA 2023-2
 
 * Fecha:  22/10/2023
 
@@ -81,7 +81,7 @@ Actas de las reuniones en las que se tomaron decisiones importantes
   * Acuerdo 2023-02-08: Realizar una revisión periódica de los acuerdos tomados en esta reunión para garantizar su aplicación y realizar ajustes según sea necesario.
 
 
-## ACTA 2023-3
+### ACTA 2023-3
 
 * Fecha:  24/10/2023 y 25/10/2023
 
@@ -96,7 +96,7 @@ Actas de las reuniones en las que se tomaron decisiones importantes
   * Acuerdo 2023-03-04: Preparación para el Milestone 1.
 
 
-## ACTA 2023-4
+### ACTA 2023-4
 
 * Fecha:  11/11/2023 y 13/11/2023
 
