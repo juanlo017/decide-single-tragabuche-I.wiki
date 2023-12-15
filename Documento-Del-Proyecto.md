@@ -94,14 +94,13 @@ Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
     WhatsApp: Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.
     Discord: A través de un servidor de esta herramienta, hemos realizado una serie de llamadas para solucionar las incidencias que nos han surgido durante el desarrollo del proyecto, consultar dudas al resto del equipo o intercambiar cualquier información relacionada con el proyecto.
     Issues: Una vez definida la gestión de incidencias, se empezó a usar las propias herramientas que proporciona Github.
-    Tablero: Además de las issues, se empezó a usar el tablero.
+    GitHub Projects: Además de las issues, se empezó a usar el tablero kanban de GitHub Projects para ayudar a la gestión de las issues.
 
 Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
 
-    GitHub Actions: Para la integración continua (ver sección Gestión de la construcción e integración continua).
+    GitHub Actions: Para la integración continua.
     Codacy: Para la gestión de la calidad.
     Docker: Para el despliegue de contenedores.
-    Vagrant: Para el despliegue en máquina virtuales.
 
 Proceso:
    
