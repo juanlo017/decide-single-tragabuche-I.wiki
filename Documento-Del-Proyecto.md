@@ -27,7 +27,8 @@ Enlaces de interés
 Indicadores del proyecto
 =====================================
 
-(debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces)
+Insights del proyecto: https://github.com/juanlo017/decide-single-tragabuche-I/graphs/contributors?from=2023-10-15&to=2023-12-15&type=c
+GitHub projects: https://github.com/users/juanlo017/projects/2
 
 | Miembro del equipo | 	Horas | 	Commits | 	LoC | 	Test | 	Issues | 	Incremento | 
 | ------------------------------ | -----| ---- | ----- | ----- | ----- | -------------------- |
