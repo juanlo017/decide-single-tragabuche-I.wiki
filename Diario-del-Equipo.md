@@ -65,4 +65,16 @@ Actas de las reuniones en las que se tomaron decisiones importantes
   * Acuerdo 2023-01-08: Realizar una revisión periódica de los acuerdos tomados en esta reunión para garantizar su aplicación y realizar ajustes según sea necesario.
 
 
+## ACTA 2023-2
 
+* Fecha:  24/10/2023 y 25/10/2023
+
+* Asistentes: Javier Grosso, José Castro, Alexander | Alicia Sánchez, Juan López, Samuel Albalat, Pablo Cuenca 
+
+* Acuerdos tomados:
+
+  * Acuerdo 2023-02-01: Seleccionar las tareas necesarias para el proyecto. Se establecen las tareas prioritarias y las de menos importancia. 
+
+  * Acuerdo 2023-02-02: Repartir las tareas entre los miembros del equipo, asignándolas de acuerdo con las habilidades de cada uno. Se busca equilibrar la carga de trabajo y asegurar que cada tarea sea llevada a cabo de manera efectiva.
+
+  * Acuerdo 2023-02-04: Preparación para el Milestone 1.
