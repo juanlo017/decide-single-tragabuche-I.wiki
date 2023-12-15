@@ -28,6 +28,7 @@ Indicadores del proyecto
 =====================================
 
 Insights del proyecto: https://github.com/juanlo017/decide-single-tragabuche-I/graphs/contributors?from=2023-10-15&to=2023-12-15&type=c
+
 GitHub projects: https://github.com/users/juanlo017/projects/2
 
 | Miembro del equipo | 	Horas | 	Commits | 	LoC | 	Test | 	Issues | 	Incremento | 
