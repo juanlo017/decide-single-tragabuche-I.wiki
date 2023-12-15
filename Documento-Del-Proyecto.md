@@ -148,48 +148,51 @@ Proceso de gestión de issues:
 Entorno de desarrollo (800 palabras aproximadamente)
 =====================================
 
-Para el desarrollo de la aplicación, se han usado entornos de desarrollo virtual Python en Ubuntu usando el framework de Django. Cinco miembros del equipo de desarrollo han usado máquinas virtuales a través de la aplicación VirtualBox, usando la ova de Ubuntu proporcionada por la asignatura. En concreto, se han usado las versiones 6.1.48 de virtualbox, en las máquinas virtuales la versión 22.04.3 LTS de Ubuntu, y en la partición la versión ---- de Ubuntu. También se ha usado para interfaz de programación la aplicación Visual Studio.
+Para el desarrollo de la aplicación, se han usado entornos de desarrollo virtual Python en Ubuntu usando el framework de Django. Cinco miembros del equipo de desarrollo han usado máquinas virtuales a través de la aplicación VirtualBox, usando la ova de Ubuntu proporcionada por la asignatura. En concreto, se han usado las versiones 6.1.48 de virtualbox, en las máquinas virtuales la versión 22.04.3 LTS de Ubuntu, y en la partición la versión 22.04.3 LTS de Ubuntu. También se ha usado para interfaz de programación la aplicación Visual Studio.
 
 En torno a las aplicaciones, se han instalado las siguientes, las cuales están en el archivo requirements.txt:
--Django 4.1: marco de desarrollo web en Python que permite simplificar el desarrollo de aplicaciones. Parte de sus puntos clave es incluir un patrón de diseño Modelo-Vista-Plantilla (MVT), que es una versión del diseño Modelo-Vista-Controlador especifica de Django.
--Pycryptodome 3.15.0: librería de Python que ofrece funciones criptográficas.
--Djangorestframework 3.14.0: extension de Django que facilita el desarrollo de APIs web.
--Django-cors-headers 3.13.0: librería de django que hace más fácil gestionar las solicitudes HTTP en aplicaciones web.
--Request 2.28.1: librería Apache2 para peticiones HTTP escrita en Python
--Django-filter 22.1: librería de Django que permite la creación de filtros en las consultas a la base de datos.
--Pycopg2 2.9.4: controlador para la interacción con PostgreSQL desde un lenguaje de programación Python
--Coverage 6.5.0: herramienta que nos permite medir la cobertura del código en los tests.
--Jsonnet 0.18.0: lenguaje de plantillas para los json.
--Django-nose 1.4.6: extension de Django que permite integrar nose para las pruebas unitarias.
--Django-rest-swagger 2.2.0: herramienta de integración de interfaz Swagger para APIs construidas en Django Rest.
--Selenium 4.7.2: herramienta para automatizar las pruebas web.
--Pynose 1.4.8: test de detección de olores para python.
+
+- Django 4.1: marco de desarrollo web en Python que permite simplificar el desarrollo de aplicaciones. Parte de sus puntos clave es incluir un patrón de diseño Modelo-Vista-Plantilla (MVT), que es una versión del diseño Modelo-Vista-Controlador especifica de Django.
+- Pycryptodome 3.15.0: librería de Python que ofrece funciones criptográficas.
+- Djangorestframework 3.14.0: extension de Django que facilita el desarrollo de APIs web.
+- Django-cors-headers 3.13.0: librería de django que hace más fácil gestionar las solicitudes HTTP en aplicaciones web.
+- Request 2.28.1: librería Apache2 para peticiones HTTP escrita en Python
+- Django-filter 22.1: librería de Django que permite la creación de filtros en las consultas a la base de datos.
+- Pycopg2 2.9.4: controlador para la interacción con PostgreSQL desde un lenguaje de programación Python
+- Coverage 6.5.0: herramienta que nos permite medir la cobertura del código en los tests.
+- Jsonnet 0.18.0: lenguaje de plantillas para los json.
+- Django-nose 1.4.6: extension de Django que permite integrar nose para las pruebas unitarias.
+- Django-rest-swagger 2.2.0: herramienta de integración de interfaz Swagger para APIs construidas en Django Rest.
+- Selenium 4.7.2: herramienta para automatizar las pruebas web.
+- Pynose 1.4.8: test de detección de olores para python.
 
 Y de herramientas se han usado las siguientes:
--Git: para la gestión del código
--Github: para la gestión del código de forma remota
--Ubuntu: como sistema operativo
--Visual Studio: para la interfaz de programación
--Pip: para la gestión del código de paquetes de Python
--Postgres: para la base de datos
+
+- Git: para la gestión del código
+- Github: para la gestión del código de forma remota
+- Ubuntu: como sistema operativo
+- Visual Studio: para la interfaz de programación
+- Pip: para la gestión del código de paquetes de Python
+- Postgres: para la base de datos
 
 Instrucciones para tener un entorno de desarrollo funcional:
-1.-Instalar Ubuntu, ya sea en máquina virtual con VirtualBox o en una partición
-2.- Instalar Python 3.10
-3.-Crear y activar un entorno virtual
+
+1. Instalar Ubuntu, ya sea en máquina virtual con VirtualBox o en una partición
+2. Instalar Python 3.10
+3. Crear y activar un entorno virtual
 Python3 -m venv egcenv (para crear el entorno virtual)
 Source egcenv/bin/actívate (para activar el entorno virtual)
-4.-Clonar o descargar el repositorio decide-single-tragabuche-I
-5.-Instalar las dependencias
+4. Clonar o descargar el repositorio decide-single-tragabuche-I
+5. Instalar las dependencias
 Accedemos a la carpeta que contiene el fichero requirements.txt y ejecutamos
 Pip install -r requirements.txt
-6.- Creamos la base de datos con postgres, creamos un usuario de postgres y una base de datos. A continuación un ejemplo, pero podemos usar el usuario, contraseña y nombre de base de datos que queramos
+6. Creamos la base de datos con postgres, creamos un usuario de postgres y una base de datos. A continuación un ejemplo, pero podemos usar el usuario, contraseña y nombre de base de datos que queramos
 sudo su – postgres
 psql -c “create user decideuser with password decidepass123”
 psql -c “create database decidedb owner decideuser”
-7.- Modificamos el archive local_settings.py para añadir el usuario y la base de datos recién creada. También configurar los puertos y url de ejecución si es necesario.
-8.- Instalar visual studio para trabajar con el código.
-9.- Ejecutar la aplicación
+7. Modificamos el archive local_settings.py para añadir el usuario y la base de datos recién creada. También configurar los puertos y url de ejecución si es necesario.
+8. Instalar visual studio para trabajar con el código.
+9. Ejecutar la aplicación
 Realizamos las migraciones dentro de la carpeta del proyecto
 Python3 manage.py makemigrations
 Python3 manage.py migrate
