@@ -168,7 +168,7 @@ Proponer un cambio en decide se creará una issue en el repositorio y se les añ
 - Se cierra la issue.
 - Si procede se creará y pusheará una tag al repo y el workflow de releases se encargará a hacer la release de la tag asociada.
 
-Ejemplo de gestión de issue: [#44](https://github.com/juanlo017/decide-single-tragabuche-I/issues/44)
+Ejemplo de gestión de issue: [#44]([#44](https://github.com/juanlo017/decide-single-tragabuche-I/issues/44))
 
 
 Conclusiones y trabajo futuro
