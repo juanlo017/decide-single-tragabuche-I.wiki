@@ -64,6 +64,9 @@ El registro de nuevo usuarios se realizó con la intención de permitir a nuevos
 Un sistema para realizar login no requiere ser implementado ya que la pantalla en la que se realizan las votaciones dispone de un sistema de login.
 5. **PostProcesado de Borda:**
 El PostProcesado de borda es notablemente mas complejo que el de paridad. No es comúnmente utilizado como PostProcesado ya que es un sistema de votación en si mismo. El sistema de Borda inicia asignando una serie de puntos a cada opción y ordena las distintas opciones según esta serie de puntos que se les han asignado. Los puntos de cada opción se acumulan a lo largo de todas las votaciones realizadas y la opción ganadora resultará ser la que ha obtenido una mayor puntuación a lo largo del proceso.
+6. **Importación de Excel para el censo:**
+Esta implementación se llevará a cabo debido a lo tedioso que se puede volver el sistema de censo. Con este incremento se pretende facilitar el trabajo de los administradores permitiéndoles añadir directamente el censo de una votación a través de una importación de un archivo de Excel. En este Excel deberán estar añadidos todos los usuarios que vayan a ser añadidos a la votación así como la propia votación en la que van a estar censados. Con este sistema todos los usuarios serán añadidos sin dificultades mas allá de la de realizar el Excel.
+
 
 En cada uno de estos incrementos están asumidos los añadidos de tests. Además de los tests informales que deberán ser realizados por varios o todos los miembros deben contar con una batería de formales. Estos tests no deben ser de algún tipo en concreto, principalmente se realizarán tests unitarios por la simplicidad de los mismos pero los miembros del equipo son libres de realizar tests pair-wise, n-wise, regresión, CRUD...etc. Por supuesto, los incrementos deben poder superar estos tests o de lo contrarios no serán añadidos como completos.
 
