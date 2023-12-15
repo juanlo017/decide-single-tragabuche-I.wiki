@@ -49,26 +49,46 @@ Ninguna, es un proyecto Single
 
 Resumen ejecutivo (800 palabras aproximadamente)
 =====================================
-La decisión de tareas a realizar se abordó con mucha libertad, se decidió que, ya que pertenecíamos a un equipo de categoría "single", podíamos tomar las tareas que nos pareciesen mas interesantes de manera individual.
+En este documento recogeremos los puntos mas importantes que se han tenido en cuenta y mantenido a la hora de realizar el proyecto “decide-single-tragabuche-1”.
+En primer lugar, comenzaremos hablando de la **Descripción del sistema**:
 Esta aplicación se encuentra desarrollada en un entorno de trabajo diferente a cualquiera que hayan utilizado los miembros del equipo. Ya que disponíamos de seis miembros en el equipo de desarrollo del proyecto, decidimos que la mejor idea era dividirnos por parejas para poder hacer uso de la estrategia de "peer programming". Esta estrategia consiste en que un miembro de la pareja comparte su pantalla y realiza sus tareas mientras que otro miembro se encuentra a su lado, no revisando sus tareas, sino su trabajo. De esta manera podíamos encontrar una manera de hacer frente a los retos que nos propone la aplicación decide y Django. 
 A continuación, se enumerarán las tareas que se han realizado junto a una breve descripción de cada método:
 1. **Traducciones:**
-Para la implementación de traducciones se han realizado cambios tanto al backend como al frontend para añadir a la pantalla la posibilidad de que se puedan realizar cambios de idioma. Se han implementado una gran cantidad de los mismos, entre ellos encontramos algunos mas interesantes como el esperanto o el turco.
+Se han añadido traducciones a mas de 5 idiomas diferentes para que usuarios de múltiples países puedan usar la aplicación
 2. **Votación Si/No:**
-La votación si/no resulta bastante auto descriptiva en el título. Para la implementación de este tipo de votación se decidió añadir una posibilidad nueva en la lista de votaciones y la votación cuenta con la peculiaridad de que los campos de respuestas no pueden ser rellenados. Las posibilidades de respuesta se añaden automáticamente al seleccionar el tipo de pregunta que se esta realizando. 
-Contar con este tipo de votación resulta de gran ayuda para ciertas preguntas y ahorra tiempo en la realización de las mismas.
+Se ha añadido este tipo de votación para simplificar la creación de las mismas
 3. **PostProcesado de paridad:**
-El PostProcesado de paridad se realizó en la parte de backend de la aplicación. Este sistema de PostProcesado busca igualar los votos tras los resultados de la votación. Este procesa busca reajustar los resultados de la votación con algún propósito. En algunas ocasiones puede ser con la intención de buscar algún tipo de cuota pero principalmente se usa con la idea de igualar un resultado cuando la votación inicia de manera dispar. Es decir, cuando una votación ya cuenta con un número de votos antes de iniciarse.
+Se añadió este PostProcesado con el interés de poder aplicar la paridad a votaciones dispares de inicio.
 4. **Registro de nuevos usuarios:**
-El registro de nuevo usuarios se realizó con la intención de permitir a nuevos usuarios darse de alta en el sistema decide. Estos nuevos usuarios rellenarían un formulario con distintos campos para poder ser añadidos a la base de datos general. Donde un administrador los añadiría al censo de una votación para permitirles acceder a la misma.
-Un sistema para realizar login no requiere ser implementado ya que la pantalla en la que se realizan las votaciones dispone de un sistema de login.
+Con este incremento ahora los usuarios podrán darse de alta de manera independiente a los administradores facilitando la tarea de los mismos.
 5. **PostProcesado de Borda:**
-El PostProcesado de borda es notablemente mas complejo que el de paridad. No es comúnmente utilizado como PostProcesado ya que es un sistema de votación en si mismo. El sistema de Borda inicia asignando una serie de puntos a cada opción y ordena las distintas opciones según esta serie de puntos que se les han asignado. Los puntos de cada opción se acumulan a lo largo de todas las votaciones realizadas y la opción ganadora resultará ser la que ha obtenido una mayor puntuación a lo largo del proceso.
+Este PostProcesado se añadió para aumentar la variedad de posibles PostProcesado.
 6. **Importación de Excel para el censo:**
-Esta implementación se llevará a cabo debido a lo tedioso que se puede volver el sistema de censo. Con este incremento se pretende facilitar el trabajo de los administradores permitiéndoles añadir directamente el censo de una votación a través de una importación de un archivo de Excel. En este Excel deberán estar añadidos todos los usuarios que vayan a ser añadidos a la votación así como la propia votación en la que van a estar censados. Con este sistema todos los usuarios serán añadidos sin dificultades mas allá de la de realizar el Excel.
-
-
+Esta implementación se realiza para añadir calidad de uso para los administradores a la hora de añadir censos.
 En cada uno de estos incrementos están asumidos los añadidos de tests. Además de los tests informales que deberán ser realizados por varios o todos los miembros deben contar con una batería de formales. Estos tests no deben ser de algún tipo en concreto, principalmente se realizarán tests unitarios por la simplicidad de los mismos pero los miembros del equipo son libres de realizar tests pair-wise, n-wise, regresión, CRUD...etc. Por supuesto, los incrementos deben poder superar estos tests o de lo contrarios no serán añadidos como completos.
+
+Para continuar, hablaremos acerca del **Proceso de desarrollo**:
+
+Para trabajar entre todos los miembros utilizamos como medios de comunicación tanto informales como WhatsApp o discord, donde se crearon grupos con todos los miembros para que pudiésemos comunicarnos, como círculos de comunicación mas formales como las issues de github o el tablero “projects” del repositorio.
+Para poder mantener un ciclo de integración continúa se hizo uso de herramientas como Github Actions y Codacy. De esta manera se agilizaba enormemente la integración de los distintos incrementos pues podían probarse antes de tratar de unirlos al resto del proyecto.
+
+El proceso de realización del **Desarrollo de un incremento** sería el siguiente:
+
+En primer lugar, se haría un análisis y una elección del incremento a realizar. 
+A continuación, se crearía una issue en github y una rama correspondiente a dicha issue. 
+Más tarde se realiza la redacción del código, su pack de testeos, comprobando que todo funciona correctamente por supuesto. 
+Finalmente se realiza un commit, un push a la rama y, tras comprobar que no hay conflictos, que pasa el workflow y ha sido revisado y aprobado con un “check” en el “pull request” por parte de otro compañero, esa funcionalidad será añadida la rama principal y se lanzará una nueva release incrementando la versión en la que nos encontramos según corresponda con el apartado de gestión del versionado del proyecto.
+
+Continuaremos con el **Entorno de desarrollo**:
+
+El entorno de desarrollo que se ha utilizado en la aplicación decide es Django. Casi todos los miembros, cinco para ser exactos, han utilizado máquina virtual haciendo uso de la aplicación VirtualBox con la imagen de Ubuntu proporcionada por decide. Estas imágenes contenían la versión 22.04.3 de Ubuntu. 
+Para la realización del código se ha utilizado Visual Studio.
+
+Entre las aplicaciones necesarias incluidas en el requirements.txt destacaremos:
+Django y todas sus variantes, Coverage, Selenium y Pynose. Estos últimos los utilizaremos para poder realizar tareas de testing, así como análisis del código.
+
+Finalmente enumeraremos las herramientas que han sido necesarias para llevar a cabo este proyecto:
+Git y Github para la gestión del código, Ubuntu como sistema operativo, Pip para gestión de paquetes y finalmente Postgres para gestionar las bases de datos.
 
 
 
