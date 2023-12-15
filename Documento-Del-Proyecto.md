@@ -86,17 +86,25 @@ Se explicará el sistema desarrollado desde un punto de vista funcional y arquit
 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 =====================================
 
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente.
 
-Entorno de desarrollo (800 palabras aproximadamente)
-=====================================
+Para desarrollar el proyecto, a nivel interno del subequipo de decide-part-chiclana-2, se realizo una repartición de las tareas sugeridas en la wiki, que son las tareas que están asignadas en el tablero del equipo.
 
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+Para trabajar de manera conjunta, hemos usado las siguientes herramientas:
 
-Ejercicio de propuesta de cambio 
-=====================================
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+    WhatsApp: Mediante un grupo formado por todos los integrantes del equipo, se he llevado a cabo el seguimiento y control del proyecto.
+    Discord: A través de un servidor de esta herramienta, hemos realizado una serie de llamadas para solucionar las incidencias que nos han surgido durante el desarrollo del proyecto, consultar dudas al resto del equipo o intercambiar cualquier información relacionada con el proyecto.
+    Issues: Una vez definida la gestión de incidencias, se empezó a usar las propias herramientas que proporciona Github.
+    Tablero: Además de las issues, se empezó a usar el tablero.
 
+Además de emplear las herramientas hasta ahora nombradas, también hemos trabajado con:
+
+    GitHub Actions: Para la integración continua (ver sección Gestión de la construcción e integración continua).
+    Codacy: Para la gestión de la calidad.
+    Docker: Para el despliegue de contenedores.
+    Vagrant: Para el despliegue en máquina virtuales.
+
+Proceso:
+   
 - Análisis y elección de posibles cambios: Primero se analizan los posibles cambios que hacer en el proyecto de decide, mirando las propuestas de cambio de la wiki de la asignatura y eligiendo aquella que sea oportuna implementar.
 - Crear issue: Utilizando la plantilla descrita en el documento de gestión de issues del grupo de trabajo creamos la issue correspondiente a la funcionalidad. Esta debe incluir una descripción, persona responsable del cambio y responsable de revisión del cambio, fecha de reporte y fecha estimada finalización. Hay que incluir también las tags correspondientes de prioridad y la tag de feature de la issue.
 - Crear la rama correspondiente a la funcionalidad: Se creará la rama para dicha funcionalidad, siguiendo la gestión de ramas descrita en la metodología de ramas gitflow. Esto se puede hacer desde el propio github o de manera local con los comandos: `git branch <nombre>` (crea la rama), y posteriormente ejecutar el comando: `git push -u origin <nombre-rama>` (añade la rama al repositorio remoto).
@@ -110,6 +118,17 @@ Se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 - Cuando estos 2 checks se han superado, se podrá hacer el merge de las funcionalidades a develop y posteriormente a master.
 - Se cierra la issue.
 - Si procede se creará y pusheará una tag al repo y el workflow de releases se encargará a hacer la release de la tag asociada.
+
+
+Entorno de desarrollo (800 palabras aproximadamente)
+=====================================
+
+Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí.
+
+Ejercicio de propuesta de cambio 
+=====================================
+Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto.
+
 
 Conclusiones y trabajo futuro
 =====================================
