@@ -38,7 +38,7 @@ GitHub projects: https://github.com/users/juanlo017/projects/2
 | López  Quirós, Juan |	41 | 23 | 314 | 09 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (borda), workflow releases y build, configuracion docker |
 | Cuenca Pérez, Pablo |	40,5 | 11 | 413 | 06 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (parity),  workflow releases y build, configuracion docker |
 | Castro Vázquez, Jose  | HH | XX | YY | ZZ | II | Descripción breve |
-|TOTAL 	|  | 157,5 | 3.015 | 32 | 20 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
+|TOTAL 	| 157,5  |  | 3.015 | 32 | 20 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
 
 
 Integración con otros equipos
