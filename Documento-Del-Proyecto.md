@@ -37,7 +37,7 @@ GitHub projects: https://github.com/users/juanlo017/projects/2
 | Grosso Gómez de Terreros, Javier | 55 | 14 | 3057 | 20 | 11 | Implementación de la traducción a diferentes idiomas |
 | Sánchez Hossford, Alexander Alicia  |	50 | 12 | 553 | 14 | 14 | Funcionalidad para las votaciones de tipo Sí/No, configuracion docker |
 | López  Quirós, Juan |	51 | 23 | 314 | 09 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (borda), workflow releases y build, configuracion docker |
-| Cuenca Pérez, Pablo |	50,5 | 14 | 455 | 06 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (parity),  workflow releases y build, configuracion docker |
+| Cuenca Pérez, Pablo |	50,5 | 14 | 455 | 09 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (parity),  workflow releases y build, configuracion docker |
 | Castro Vázquez, Jose  | HH | XX | YY | ZZ | II | Abandona equipo |
 | Albalat Ortiz, Samuel  | HH | XX | YY | ZZ | II | Abandona equipo |
 |TOTAL 	| 206,5  | 63 | 4.379 | 49 | 22 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
