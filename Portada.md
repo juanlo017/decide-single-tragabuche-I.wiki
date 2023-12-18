@@ -15,9 +15,8 @@ Miembros del equipo
 | Castro Vázquez, Jose  | -  |
 | Sánchez Hossford, Alexander Alicia  | 10  |
 | López  Quiros, Juan | 10  |
-| Albalat Ortiz, Samuel  | 10  |
-| Cuenca Pérez, Pablo  | 10  |
 | Albalat Ortiz, Samuel  | -  |
+| Cuenca Pérez, Pablo  | 10  |
 
 
 Enlaces de interés
