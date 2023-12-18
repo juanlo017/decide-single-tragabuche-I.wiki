@@ -40,7 +40,7 @@ GitHub projects: https://github.com/users/juanlo017/projects/2
 | Cuenca Pérez, Pablo |	50,5 | 14 | 455 | 09 | 12 | Funcionalidad de registro e implementación de distintos tipos de postprocesado (parity),  workflow releases y build, configuracion docker |
 | Castro Vázquez, Jose  | HH | XX | YY | ZZ | II | Abandona equipo |
 | Albalat Ortiz, Samuel  | HH | XX | YY | ZZ | II | Abandona equipo |
-|TOTAL 	| 206,5  | 63 | 4.379 | 52 | 22 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
+|TOTAL 	| 206,5  | 63 | 4.379 | 52 | 24 | Se ha implementado en el sistema las traducciones a otros idiomas, las votaciones Si/No, registro de usuarios y se han añadido 2 tipos de postprocesado |
 
 
 Integración con otros equipos
