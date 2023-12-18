@@ -14,10 +14,11 @@ Miembros del equipo
 | Miembro | Implicacion |
 | ---------------------------------| ------------- |
 | Grosso Gómez de Terreros, Javier  | 10  |
-| Castro Vázquez, Jose  | 10  |
+| Castro Vázquez, Jose  | -  |
 | Sánchez Hossford, Alexander Alicia  | 10  |
 | López  Quiros, Juan | 10  |
 | Cuenca Pérez, Pablo  | 10  |
+| Albalat Ortiz, Samuel | - |
 
 
 Enlaces de interés
